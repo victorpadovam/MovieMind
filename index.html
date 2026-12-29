@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MovieMind | Recomendações Inteligentes</title>
+
+    <meta
+        name="description"
+        content="Descubra filmes personalizados com inteligência artificial."
+    />
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+
+    <script type="module" src="/src/main.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon">M</span>
+            <span>MovieMind</span>
+        </div>
+
+        <nav class="navigation">
+            <a href="#inicio" class="active">Início</a>
+            <a href="#recomendacoes">Recomendados</a>
+            <a href="#catalogo">Explorar filmes</a>
+            <a href="#perfil">Meu perfil</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="icon-button" id="searchButton">
+                🔍
+            </button>
+
+            <div class="user-profile" id="profileButton">
+                <span class="avatar">V</span>
+                <span>Meu perfil</span>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="badge-ai">
+                    ✦ RECOMENDAÇÃO COM INTELIGÊNCIA ARTIFICIAL
+                </span>
+
+                <h1>
+                    Descubra seu próximo
+                    <span>filme favorito.</span>
+                </h1>
+
+                <p>
+                    Uma experiência personalizada que aprende com
+                    seus gostos e encontra filmes que combinam com você.
+                </p>
+
+                <div class="hero-actions">
+
+                    <button class="primary-button" id="recommendButton">
+                        ✦ Descobrir recomendações
+                    </button>
+
+                    <button class="secondary-button" id="exploreButton">
+                        Explorar catálogo
+                    </button>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong id="movieCount">0</strong>
+                        <span>Filmes no catálogo</span>
+                    </div>
+
+                    <div>
+                        <strong id="ratingCount">0</strong>
+                        <span>Avaliações</span>
+                    </div>
+
+                    <div>
+                        <strong id="recommendationCount">0</strong>
+                        <span>Recomendações</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RECOMENDACOES -->
+
+        <section class="section" id="recomendacoes">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-label">PERSONALIZADO PARA VOCÊ</span>
+
+                    <h2>Recomendados pela IA</h2>
+
+                    <p>
+                        Filmes selecionados com base nas suas preferências.
+                    </p>
+                </div>
+
+                <button class="text-button" id="refreshRecommendations">
+                    Atualizar recomendações →
+                </button>
+
+            </div>
+
+            <div class="recommendation-info" id="recommendationInfo">
+
+                <span class="ai-indicator"></span>
+
+                <span>
+                    Aguardando análise do seu perfil para gerar recomendações.
+                </span>
+
+            </div>
+
+            <div class="movie-grid" id="recommendationGrid">
+
+                <!-- Filmes recomendados serão renderizados pelo JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- GENEROS -->
+
+        <section class="section" id="generos">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-label">EXPLORE SEUS INTERESSES</span>
+                    <h2>Escolha um gênero</h2>
+                </div>
+
+            </div>
+
+            <div class="genre-list">
+
+                <button class="genre-card" data-genre="Sci-Fi">
+                    <span>🚀</span>
+                    <strong>Ficção científica</strong>
+                </button>
+
+                <button class="genre-card" data-genre="Drama">
+                    <span>🎭</span>
+                    <strong>Drama</strong>
+                </button>
+
+                <button class="genre-card" data-genre="Action">
+                    <span>💥</span>
+                    <strong>Ação</strong>
+                </button>
+
+                <button class="genre-card" data-genre="Comedy">
+                    <span>😂</span>
+                    <strong>Comédia</strong>
+                </button>
+
+                <button class="genre-card" data-genre="Thriller">
+                    <span>🕵️</span>
+                    <strong>Suspense</strong>
+                </button>
+
+                <button class="genre-card" data-genre="Adventure">
+                    <span>🌎</span>
+                    <strong>Aventura</strong>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CATALOGO -->
+
+        <section class="section" id="catalogo">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-label">BIBLIOTECA DE FILMES</span>
+                    <h2>Explore o catálogo</h2>
+                </div>
+
+            </div>
+
+            <div class="catalog-filters">
+
+                <input
+                    type="text"
+                    id="movieSearch"
+                    placeholder="Buscar filmes por título..."
+                />
+
+                <select id="genreFilter">
+
+                    <option value="">Todos os gêneros</option>
+                    <option value="Sci-Fi">Ficção científica</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Action">Ação</option>
+                    <option value="Comedy">Comédia</option>
+                    <option value="Thriller">Suspense</option>
+                    <option value="Adventure">Aventura</option>
+
+                </select>
+
+            </div>
+
+            <div class="movie-grid" id="catalogGrid">
+
+                <!-- Catálogo carregado pelo JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- PERFIL -->
+
+        <section class="section profile-section" id="perfil">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-label">SUA EXPERIÊNCIA</span>
+                    <h2>Meu perfil cinéfilo</h2>
+                </div>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-avatar">
+                    V
+                </div>
+
+                <div class="profile-content">
+
+                    <h3>Victor</h3>
+
+                    <p>
+                        Seu perfil de preferências será construído
+                        a partir das avaliações dos filmes.
+                    </p>
+
+                    <div class="profile-preferences" id="userPreferences">
+
+                        <span>Suas preferências aparecerão aqui.</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="logo">
+            <span class="logo-icon">M</span>
+            <span>MovieMind</span>
+        </div>
+
+        <p>
+            Inteligência artificial aplicada à descoberta de filmes.
+        </p>
+
+        <span>Projeto pessoal de Engenharia de IA Aplicada.</span>
+
+    </footer>
+
+</body>
+<script type="module" src="/src/main.js"></script>
+</html>

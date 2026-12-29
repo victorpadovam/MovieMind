@@ -1,0 +1,112 @@
+
+[
+  {
+    "id": 1,
+    "name": "Victor",
+    "email": "victor@moviemind.com",
+    "avatar": "V",
+    "favoriteGenres": [
+      "Sci-Fi",
+      "Action",
+      "Thriller",
+      "Adventure"
+    ],
+    "favoriteDirectors": [
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "preferredYears": [
+      1990,
+      2025
+    ],
+    "profileDescription": "Gosta de ficção científica, tecnologia, viagens no tempo, suspense e histórias complexas.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": 2,
+    "name": "Ana",
+    "email": "ana@moviemind.com",
+    "avatar": "A",
+    "favoriteGenres": [
+      "Drama",
+      "Romance",
+      "Comedy"
+    ],
+    "favoriteDirectors": [
+      "Robert Zemeckis",
+      "Greta Gerwig"
+    ],
+    "preferredYears": [
+      2000,
+      2025
+    ],
+    "profileDescription": "Gosta de histórias emocionantes, romances, comédias e filmes com personagens marcantes.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": 3,
+    "name": "Lucas",
+    "email": "lucas@moviemind.com",
+    "avatar": "L",
+    "favoriteGenres": [
+      "Action",
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "favoriteDirectors": [
+      "Christopher Nolan",
+      "David Fincher"
+    ],
+    "preferredYears": [
+      1980,
+      2025
+    ],
+    "profileDescription": "Gosta de filmes de ação, investigação, crime, suspense psicológico e histórias com reviravoltas.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": 4,
+    "name": "Mariana",
+    "email": "mariana@moviemind.com",
+    "avatar": "M",
+    "favoriteGenres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "favoriteDirectors": [
+      "Hayao Miyazaki",
+      "John Lasseter"
+    ],
+    "preferredYears": [
+      1990,
+      2025
+    ],
+    "profileDescription": "Gosta de animações, fantasia, aventuras, mundos mágicos e histórias criativas.",
+    "createdAt": "2026-01-01"
+  },
+  {
+    "id": 5,
+    "name": "Pedro",
+    "email": "pedro@moviemind.com",
+    "avatar": "P",
+    "favoriteGenres": [
+      "History",
+      "Drama",
+      "War",
+      "Action"
+    ],
+    "favoriteDirectors": [
+      "Ridley Scott",
+      "Christopher Nolan"
+    ],
+    "preferredYears": [
+      1970,
+      2025
+    ],
+    "profileDescription": "Gosta de filmes históricos, guerras, biografias, conflitos políticos e grandes produções.",
+    "createdAt": "2026-01-01"
+  }
+]
