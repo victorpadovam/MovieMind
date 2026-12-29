@@ -132,3 +132,5 @@ O aplicativo no navegador **não usa o Qdrant**; só esse script.
 ## Autor
 
 Victor Padovam — [LinkedIn](https://www.linkedin.com/in/victor-padovam-b4b4b715b/)
+
+<img width="1257" height="733" alt="Captura de Tela 2026-12-29 às 09 56 21" src="https://github.com/user-attachments/assets/4b1423f1-1af1-472f-97bb-5ab9ae3ad0ec" />
